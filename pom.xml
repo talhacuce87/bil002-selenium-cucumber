@@ -90,6 +90,7 @@
                     <includes>
                         <include>**/CucumberTestRunner.java</include>
                     </includes>
+                    <argLine>-Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8</argLine>
                     <systemPropertyVariables>
                         <browser>${browser}</browser>
                         <headless>${headless}</headless>

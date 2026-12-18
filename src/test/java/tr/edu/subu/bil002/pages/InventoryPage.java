@@ -25,6 +25,8 @@ public class InventoryPage extends StorePage {
 
     public InventoryPage yuklenmesiniBekle() {
         adresBekle("/inventory.html");
+        // SPA: adres, içerik çizilmeden değişir; yalnızca liste sayfasında olan sıralama kutusu beklenir
+        gorunur(SIRALAMA);
         hepsiGorunur(URUN_KARTI);
         return this;
     }
@@ -61,7 +63,9 @@ public class InventoryPage extends StorePage {
     }
 
     public ProductDetailPage urunDetayiniAc(String urunAdi) {
-        tikla(urunKarti(urunAdi).findElement(URUN_ADI));
+        WebElement baslik = urunKarti(urunAdi).findElement(URUN_ADI);
+        tikla(baslik);
+        wait.until(ExpectedConditions.stalenessOf(baslik));
         return new ProductDetailPage(driver).yuklenmesiniBekle();
     }
 
