@@ -1,0 +1,30 @@
+# mvn test çıktısı (özet) — 18.12.2026 18:17, Chrome headless, Windows 11
+
+Scenario: Standart kullanıcı giriş yapar ve ürün listesini görür   # features/giris.feature:9
+Scenario Outline: Hatalı veya eksik giriş bilgileri reddedilir   # features/giris.feature:21
+Scenario Outline: Hatalı veya eksik giriş bilgileri reddedilir   # features/giris.feature:22
+Scenario Outline: Hatalı veya eksik giriş bilgileri reddedilir   # features/giris.feature:23
+Scenario Outline: Hatalı veya eksik giriş bilgileri reddedilir   # features/giris.feature:24
+Scenario Outline: Hatalı veya eksik giriş bilgileri reddedilir   # features/giris.feature:25
+Scenario: Oturum açmadan ürün sayfasına doğrudan erişilemez   # features/giris.feature:27
+Scenario: Çıkış yapan kullanıcı ürün sayfasına geri dönemez   # features/giris.feature:32
+Scenario: Geçerli teslimat bilgileriyle sipariş tamamlanır   # features/odeme.feature:13
+Scenario Outline: Eksik teslimat bilgisiyle ödemeye devam edilemez   # features/odeme.feature:29
+Scenario Outline: Eksik teslimat bilgisiyle ödemeye devam edilemez   # features/odeme.feature:30
+Scenario Outline: Eksik teslimat bilgisiyle ödemeye devam edilemez   # features/odeme.feature:31
+Scenario: Sipariş özetinden vazgeçilince sepet korunur   # features/odeme.feature:33
+Scenario: Seçilen ürünler sepete eklenir ve sepet sayfasında listelenir   # features/sepet.feature:9
+Scenario: Sepet sayfasında çıkarılan ürün listeden ve rozetten düşer   # features/sepet.feature:18
+Scenario: Ürün listesinden geri alınan ürün sepeti boşaltır   # features/sepet.feature:27
+Scenario: Detay sayfasından eklenen ürün sepette korunur   # features/sepet.feature:33
+Scenario Outline: Ürünler seçilen ölçüte göre sıralanır   # features/urunler.feature:16
+Scenario Outline: Ürünler seçilen ölçüte göre sıralanır   # features/urunler.feature:17
+Scenario Outline: Ürünler seçilen ölçüte göre sıralanır   # features/urunler.feature:18
+Scenario Outline: Ürünler seçilen ölçüte göre sıralanır   # features/urunler.feature:19
+Scenario: Ürün detay sayfası listedeki ad ve fiyatı gösterir   # features/urunler.feature:21
+22 scenarios (22 passed)
+148 steps (148 passed)
+0m 41.856s
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 42.14 s -- in tr.edu.subu.bil002.runner.CucumberTestRunner
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
