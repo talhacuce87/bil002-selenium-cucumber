@@ -1,0 +1,44 @@
+name: UI Testleri (Selenium + Cucumber)
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  ui-testleri:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kodu çek
+        uses: actions/checkout@v4
+
+      - name: Java 17 kurulumu (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+
+      - name: Chrome kurulumu
+        uses: browser-actions/setup-chrome@v1
+        id: chrome
+
+      - name: Cucumber senaryolarını headless Chrome ile çalıştır
+        run: mvn -B test -Dbrowser=chrome -Dheadless=true
+
+      - name: Cucumber HTML raporunu yükle
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cucumber-raporu
+          path: target/cucumber-report/
+
+      - name: Başarısız senaryo ekran görüntülerini yükle
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ekran-goruntuleri
+          path: target/ekran-goruntuleri/
+          if-no-files-found: ignore
